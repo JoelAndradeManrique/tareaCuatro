@@ -1,0 +1,49 @@
+/* ================= RESPONSIVE DESIGN ================= */
+
+@media screen and (max-width: 768px) {
+  
+  section {
+    padding: 40px 5%;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  /* --- PORTFOLIO --- */
+  .portfolio-grid {
+    grid-template-columns: 1fr; 
+    grid-auto-rows: auto;      
+  }
+
+  .big, .wide {
+    grid-row: span 1;
+    grid-column: span 1;
+    height: 250px;
+  }
+
+  /* --- TEAM --- */
+  .team-grid {
+    grid-template-columns: 1fr; 
+    gap: 30px;
+  }
+
+  /* --- PRICING --- */
+  .pricing-grid {
+    grid-template-columns: 1fr; 
+    gap: 40px;
+  }
+
+  .price-card.featured {
+    transform: scale(1); 
+  }
+  
+  .price-card:hover {
+    transform: scale(1.03); 
+  }
+
+  /* --- BLOG --- */
+  .blog-grid {
+    grid-template-columns: 1fr; 
+  }
+}
